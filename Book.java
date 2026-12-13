@@ -1,4 +1,3 @@
-
 public class Book extends LibraryItem implements Borrowable {
     private String author;
     private String genre;
