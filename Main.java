@@ -1,4 +1,3 @@
-
 import java.util.List;
 import java.util.Scanner;
 
@@ -9,7 +8,7 @@ public class Main {
         boolean running = true;
         
         
-            System.out.println("=== Nell's Library ===");
+            System.out.println("=== Nell's Library Manager===");
         while (running) {
             System.out.println("\n-  Catalogs:");
             System.out.println("1. List all items");
