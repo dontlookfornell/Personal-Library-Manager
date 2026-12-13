@@ -1,4 +1,3 @@
-
 public class Magazine extends LibraryItem implements Borrowable{
     private int issueNumber;
     private boolean borrowed;
